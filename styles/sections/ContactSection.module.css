@@ -1,0 +1,146 @@
+/* ── Section ─────────────────────────────────── */
+.section {
+  height: 100vh;
+  background: #050505;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 6;
+  overflow: hidden;
+  padding: 0 clamp(1.5rem, 5vw, 4.5rem);
+}
+
+.section::before {
+  content: 'CONTACT';
+  position: absolute;
+  bottom: -0.06em;
+  left: -0.04em;
+  font-size: clamp(5rem, 11vw, 13rem);
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.022);
+  letter-spacing: -0.05em;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.container {
+  max-width: 760px;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.heading {
+  font-size: clamp(2.5rem, 7vw, 6rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: #fff;
+  line-height: 1;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+.heading span {
+  color: rgba(255, 255, 255, 0.18);
+}
+
+.sub {
+  font-size: var(--text-body);
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.45);
+  margin-bottom: 2.5rem;
+  max-width: 480px;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: clamp(1.1rem, 2.5vw, 1.6rem);
+  font-weight: 800;
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  padding-bottom: 0.5rem;
+  margin-bottom: 3rem;
+  transition: border-color 0.2s, color 0.2s;
+  text-decoration: none;
+}
+
+.cta:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.socials {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.socialLink {
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.socialLink:hover {
+  color: var(--accent);
+}
+
+.certs {
+  margin-bottom: 2.5rem;
+}
+
+.certsTitle {
+  font-size: var(--text-small);
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.25);
+  margin-bottom: 0.8rem;
+}
+
+.certsList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.cert {
+  font-size: var(--text-body);
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.footer {
+  font-size: var(--text-small);
+  letter-spacing: 0.1em;
+  color: rgba(255, 255, 255, 0.15);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding-top: 1.5rem;
+}
+
+/* ── Mobile ──────────────────────────────────── */
+@media (max-width: 767px) {
+  .section { padding: 0 1.25rem; align-items: flex-start; padding-top: 5rem; height: 100svh; }
+  .heading { font-size: clamp(2rem, 11vw, 3.5rem); }
+  .sub     { font-size: 0.88rem; margin-bottom: 1.75rem; }
+  .cta     { font-size: 1.1rem; margin-bottom: 2rem; }
+  .socials { gap: 1rem; margin-bottom: 2rem; }
+  .certs   { margin-bottom: 1.5rem; }
+}
+

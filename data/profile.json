@@ -1,0 +1,203 @@
+{
+  "name": {
+    "first": "Rishikesh",
+    "last": "Ojha",
+    "full": "Rishikesh Kashyap Ojha"
+  },
+  "email": "rishikesh.kashyap.ojha@gmail.com",
+  "tagline": "Turning raw data into clear, actionable insights with Python, SQL & Power BI.",
+  "description": "Building data-driven dashboards, analytics pipelines, and BI solutions with Python, SQL, and Power BI.",
+  "roles": {
+    "short": "Data Analyst",
+    "detailed": "Data Analyst · BI & Analytics · AWS Cloud Practitioner"
+  },
+  "location": {
+    "based": "India",
+    "availability": "Worldwide"
+  },
+  "available": true,
+  "bio": "Results-driven Data Analyst skilled in Python, SQL, Power BI, Excel, and AWS. Experienced in end-to-end data workflows including EDA, feature engineering, data modelling, dashboard design, and BI reporting. Built 4 real-world dashboards with quantified outcomes and delivered analytics solutions for a global fintech firm. Eager to bring strong data operations and visualisation skills to a fast-paced analyst role.",
+  "stats": [
+    { "value": "1+",  "label": "Years Experience" },
+    { "value": "5+", "label": "Projects Completed" },
+    { "value": "2",   "label": "Companies" }
+  ],
+  "skills": [
+   "Data Analyst",
+    "BI Developer",
+    "Problem Solver",
+    "Data Engineer",
+    "Power BI Expert",
+    "Python Dev",
+    "SQL Developer",
+    "ETL Specialist",
+    "EDA Specialist",
+    "Open Source",
+    "Dashboard Designer",
+    "AWS Practitioner",
+    "DAX Developer"
+  ],
+  "experience": [
+    {
+       "id": 1,
+      "role": "Data Analytics Intern",
+      "company": "Lagozon Edutech",
+      "companyShort": "LAGOZON EDUTECH",
+      "type": "Internship",
+      "location": "India",
+      "period": "May 2022",
+      "periodEnd": "Jun 2022",
+      "bullets": [
+        "Analyzed complex datasets using SQL and Excel, improving decision-making efficiency by 20%.",
+        "Built interactive Power BI dashboards with DAX to track KPIs, enabling real-time decisions across teams.",
+        "Executed end-to-end ETL workflows, boosting data accuracy by 25% and cutting manual effort by 30%."
+      ],
+      "desc": "Worked on data analysis and BI reporting using SQL, Excel, and Power BI. Built interactive dashboards with DAX and executed end-to-end ETL workflows to improve data accuracy and decision-making.",
+      "tech": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "DAX",
+        "AWS"
+      ]
+    },
+    {
+      "id": 2,
+      "role": "Data Analyst (Finance Technology Advisor)",
+      "company": "HighRadius",
+      "companyShort": "HIGHRADIUS",
+      "type": "Full-time",
+      "location": "India",
+      "period": "Oct 2023",
+      "periodEnd": "Oct 2024",
+      "bullets": [
+        "Improved Accounts Receivable (AR) efficiency by 20% by building Python-based data pipelines for ETL processing and trend analysis, enabling the finance team to act on data-driven insights faster.",
+        "Trained cross-functional teams on Power BI and BI tools, boosting adoption by 30% and elevating reporting quality.",
+        "Built predictive models with feature engineering to identify process inefficiencies, reducing workflow errors by 25%."
+      ],
+      "desc": "Built Python-based ETL pipelines and trend analysis to improve AR efficiency by 20%. Trained cross-functional teams on Power BI, boosting adoption by 30%. Built predictive models with feature engineering, cutting workflow errors by 25%.",
+      "tech": [
+        "Python",
+        "SQL",
+        "Power BI",
+        "ETL",
+        "EDA",
+        "Excel",
+        "AWS"
+      ]
+    }
+  ],
+
+   "projects": [
+    {
+      "id": 1,
+      "title": "Blinkit Sales Analysis Dashboard",
+      "subtitle": "Quick Commerce Retail Performance Analytics",
+      "type": "Dashboard",
+      "link": "https://drive.google.com/file/d/1C807IiC-181rEE9ARJdwN5fxW6WYBv5Q/view?usp=sharing",
+      "image": "/assets/projects/project-blinkit.png",
+      "tech": [
+        "Power BI",
+        "SQL",
+        "DAX",
+        "Excel",
+        "AWS"
+      ],
+      "desc": "Analyzed product mix, outlet capacity, and customer ratings to optimize quick commerce retail performance. Tracked $1.20M+ in revenue across 8,500+ inventory items, significantly accelerating data-driven decision-making."
+    },
+    {
+      "id": 2,
+      "title": "Sales Data Analytics Dashboard",
+      "subtitle": "Retail KPI & Seasonal Trend Tracker",
+      "type": "Dashboard",
+      "link": "https://app.powerbi.com/groups/me/reports/64b1db70-7e42-4129-8953-2b78eebee662/9693df7ce3dcd352c353?experience=power-bi",
+      "image": "/assets/projects/project-sales.png",
+      "tech": [
+        "Power BI",
+        "SQL",
+        "DAX",
+        "EDA",
+        "Excel",
+        "AWS"
+      ],
+      "desc": "Tracked core retail KPIs, seasonal sales trends, and department-level performance metrics. Enabled faster, data-driven operational decisions and improved business insights utilization by 15%."
+    },
+    {
+      "id": 3,
+      "title": "UPI Transaction Dashboard",
+      "subtitle": "Digital Payments & Consumer Behavior Analysis",
+      "type": "Dashboard",
+      "link": "https://app.powerbi.com/groups/me/reports/0853ecad-9960-4e45-afd6-41f5948a4c6c/b9feda440a06c9913cc4?experience=power-bi",
+      "image": "/assets/projects/project-upi.png",
+      "tech": [
+        "Power BI",
+        "AWS S3",
+        "Snowflake",
+        "SQL",
+        "DAX",
+        "EDA"
+      ],
+      "desc": "Cleaned time-series data to isolate network bottlenecks and evaluate digital consumer spending behaviors. Processed $52.5M+ in transaction value across 2,000+ records, pinpointing a 9:00 PM peak traffic window and an 80% user preference for instant payments."
+    },
+    {
+      "id": 4,
+      "title": "Loan Default & Overview Dashboard",
+      "subtitle": "Credit Risk & Lending Analytics",
+      "type": "Dashboard",
+      "link": " https://app.powerbi.com/groups/me/reports/95ef714f-1d25-4fb9-b8d5-998a410d1189/95bbb9c9f6b118039b94?experience=power-bi",
+      "image": "/assets/projects/project-loan.png",
+      "tech": [
+        "Power BI",
+        "SQL",
+        "DAX",
+        "Dataflow Gen 1"
+      ],
+      "desc": "Evaluated historical default trends (2013-2018) across employment types, income brackets, and credit score segments. Profiled risk for ~$5B in loan volume, uncovering a low 2.4% default rate for full-time employees to drive smarter lending decisions."
+    }
+  ],
+
+   "publications": [
+    {
+      "id": 1,
+      "title": "Data Analyst Certification",
+      "platform": "Udemy",
+      "year": "2026",
+      "link": "https://drive.google.com/file/d/1a5hNC2xlxLYKyUhktHRBq8ui31VBQiP2/view?usp=sharing",
+      "desc": "Comprehensive certification covering data analysis beginner to advance level, EDA, and dashboard design for analyst roles."
+    },
+    {
+      "id": 2,
+      "title": "Python Certification",
+      "platform": "Udemy",
+      "year": "2026",
+      "link": "https://drive.google.com/file/d/1s5oC9Bvj7PfrU5U3OYc9ywmbI8v2xgaS/view?usp=sharing",
+      "desc": "Certification covering Python programming fundamentals, data structures, and scripting for data analysis workflows."
+    },
+    {
+      "id": 3,
+      "title": "MySQL Certification",
+      "platform": "Udemy",
+      "year": "2025",
+      "link": "https://drive.google.com/file/d/1whhUXxYfTAUBR3hJyxcD-MNB5CcAdpJg/view?usp=sharing",
+      "desc": "Certification covering relational database design, SQL querying, and data manipulation with MySQL."
+    },
+    {
+      "id": 4,
+      "title": "AWS Cloud Practitioner",
+      "platform": "Udemy",
+      "year": "2024",
+      "link": "https://drive.google.com/file/d/1Bz8z6lgRIPQUqSBB5Deydu50Jr_cZq-Y/view?usp=sharing",
+      "desc": "Certification covering core AWS cloud concepts, services, and best practices for cloud-based data solutions."
+    }
+  ],
+  "socials": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Rishikeshcode07"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/rishikesh-ojha-181897361/"
+    }
+  ]
+}

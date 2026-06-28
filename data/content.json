@@ -1,0 +1,22 @@
+{
+  "site": {
+    "tagline": "Portfolio 2026"
+  },
+  "hero": {
+    "taglineHighlight": "experiences",
+    "freelanceNote": "Available for freelance & full-time opportunities.",
+    "availableLabel": "Available for work",
+    "pills": ["Data Analyst","BI Developer","Python Developer", "SQL Expert", "AWS Cloud Practitioner"],
+    "specialistStat": { "value": "Data + BI", "label": "Specialist" }
+  },
+  "interstitial": {
+    "availabilityLabel": "Availability",
+    "basedInLabel": "Based in",
+    "statLabels": ["Years\nexperience", "Projects\ndelivered", "Companies\nworked at"]
+  },
+  "footer": {
+    "eyebrow": "READY TO IMPACT IN THE DATA WORLD",
+     "ctaLines": ["Turning raw data","into dashboards","that drive"],
+    "ctaAccent": "decisions."
+  }
+}
